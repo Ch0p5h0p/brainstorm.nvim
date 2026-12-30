@@ -2,6 +2,8 @@
 
 A stormy theme for the best terminal editor around
 
+![Brainstorm color theme demo](demo.png)
+
 ## Installation
 Only tested on Lazy since that's what I use.
 ```lua
