@@ -10,14 +10,14 @@ local themes = {
         fg_subtle = "#596773",
         accent = "#829fb8",
 
-        red = "#e18b98",
-        orange = "#e4a477",
-        blue = "#8bb6df",
-        green = "#a6c58e",
-        purple = "#b49adf",
-        dark_orange = "#d98770",
-        yellow = "#dfc18a",
-        cyan = "#86c8d0",
+        red = "#c58d96",
+        orange = "#c99c7e",
+        blue = "#8faecb",
+        green = "#9eb394",
+        purple = "#a99acb",
+        dark_orange = "#bd8879",
+        yellow = "#c9b58c",
+        cyan = "#8bb8bd",
     },
 
     shower = {
